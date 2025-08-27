@@ -14,7 +14,7 @@ export default function Footer() {
               </div>
               <div>
                 <h3 className="text-xl font-bold">Faithful Lift</h3>
-                <p className="text-sm text-gray-400">FLT/RDC</p>
+                <p className="text-sm text-gray-400">Faithful Lift</p>
               </div>
             </div>
             <p className="text-gray-300 mb-4 max-w-md">
@@ -70,7 +70,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © 2025 Faithful Lift (FLT/RDC). Tous droits réservés.
+              © 2025 Faithful Lift. Tous droits réservés.
             </p>
             <p className="text-gray-400 text-sm mt-2 md:mt-0">
               Service disponible 24h/24, 7j/7

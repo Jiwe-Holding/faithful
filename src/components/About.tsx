@@ -40,9 +40,9 @@ export default function About() {
           }}
         />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center text-white">
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-4">À propos de FLT/RDC</h1>
+          <h1 className="text-4xl md:text-5xl font-extrabold mb-4">À propos de Faithful Lift</h1>
           <p className="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto">
-            <strong>Faithful Lift (FLT/RDC)</strong> — société d'assistance en escale bien établie et en plein essor
+                          <strong>Faithful Lift</strong> — société d'assistance en escale bien établie et en plein essor
             au cœur de l'écosystème aéroportuaire congolais.
           </p>
           <div
@@ -63,10 +63,10 @@ export default function About() {
               <h2 className="text-3xl font-bold mb-6">Notre histoire & développement</h2>
               <div className="space-y-6 text-gray-700">
                 <CardStrip title="Fondation & établissement" accent="teal">
-                  Fondée en République Démocratique du Congo, <strong className="text-teal-700">Faithful Lift (FLT/RDC)</strong> s'est rapidement imposée comme un acteur clé de l'assistance en escale.
+                  Fondée en République Démocratique du Congo, <strong className="text-teal-700">Faithful Lift</strong> s'est rapidement imposée comme un acteur clé de l'assistance en escale.
                 </CardStrip>
                 <CardStrip title="Spécialisation stratégique" accent="orange">
-                  Spécialisée dans le <em>marketing & ventes de fret international</em> et la <em>gestion de la capacité & du rendement</em>, FLT/RDC conjugue excellence opérationnelle et vision commerciale.
+                  Spécialisée dans le <em>marketing & ventes de fret international</em> et la <em>gestion de la capacité & du rendement</em>, Faithful Lift conjugue excellence opérationnelle et vision commerciale.
                 </CardStrip>
                 <CardStrip title="Base solide en manutention" accent="teal">
                   Une expertise construite sur le terrain : équipes formées, GSE adapté et process maîtrisés.
@@ -111,7 +111,7 @@ export default function About() {
       <section className="bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <div className="text-center max-w-3xl mx-auto">
-            <h2 className="text-3xl font-bold">FLT/RDC en chiffres</h2>
+            <h2 className="text-3xl font-bold">Faithful Lift en chiffres</h2>
             <p className="mt-2 text-gray-600">Des indicateurs qui reflètent notre croissance et notre excellence opérationnelle.</p>
           </div>
           <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">

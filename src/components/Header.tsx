@@ -32,7 +32,7 @@ export default function Header({ activeSection, onNavigate }: HeaderProps) {
             </div>
             <div>
               <h1 className="text-xl font-bold text-gray-900">Faithful Lift</h1>
-              <p className="text-xs text-teal-600">FLT/RDC</p>
+              <p className="text-xs text-teal-600">Faithful Lift</p>
             </div>
           </div>
 
@@ -85,7 +85,7 @@ export default function Header({ activeSection, onNavigate }: HeaderProps) {
                 </div>
                 <div>
                   <h2 className="text-lg font-bold text-gray-900">Faithful Lift</h2>
-                  <p className="text-sm text-teal-600">FLT/RDC</p>
+                  <p className="text-sm text-teal-600">Faithful Lift</p>
                 </div>
               </div>
               <button

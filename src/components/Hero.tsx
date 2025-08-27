@@ -45,7 +45,7 @@ export default function Hero({ onNavigate }: HeroProps) {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?q=80&w=2400&auto=format&fit=crop')",
+              "url('/img/hero.jpg')",
           }}
           aria-hidden
         />
@@ -64,12 +64,12 @@ export default function Hero({ onNavigate }: HeroProps) {
             <p className="inline-flex items-center gap-2 text-xs tracking-widest uppercase text-teal-200/90 bg-white/10 rounded-full px-3 py-1 mb-4">
               <Plane className="h-4 w-4" /> Ground Handling & Air Cargo
             </p>
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">
-              <span className="text-[color:var(--teal-400)]">FLT/RDC</span>
+            <h1 className="text-4xl md:text-5xl text-white font-extrabold leading-tight">
+              <span className="text-white">Faithful Lift</span>
               <br />
-              Faithful Lift — <span className="text-orange-300">Carry n Care Beyond</span>
+              <span className="text-orange-300">Carry n Care Beyond</span>
             </h1>
-            <p className="mt-6 text-lg text-gray-200 max-w-3xl mx-auto">
+            <p className="mt-6 text-lg text-white max-w-3xl mx-auto">
               Société d'assistance en escale bien établie en RDC. Spécialisée en
               <strong> Cargo Management</strong>, <strong>L&O Permits</strong>,
               <strong> Handling Assistance</strong>, <strong>Warehousing</strong> et
@@ -92,7 +92,7 @@ export default function Hero({ onNavigate }: HeroProps) {
                   color: brand.teal[100],
                 }}
               >
-                À propos de FLT/RDC
+                À propos de Faithful Lift
               </button>
             </div>
 
@@ -254,7 +254,7 @@ export default function Hero({ onNavigate }: HeroProps) {
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold">Ils nous font confiance</h2>
             <p className="mt-3 text-gray-600">
-              La fiabilité de FLT/RDC se mesure à la satisfaction durable de nos
+              La fiabilité de Faithful Lift se mesure à la satisfaction durable de nos
               partenaires et transitaires.
             </p>
           </div>
@@ -262,7 +262,7 @@ export default function Hero({ onNavigate }: HeroProps) {
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
             <Testimonial
               tone="teal"
-              quote="FLT/RDC est notre partenaire privilégié sur FIH. Leur réactivité et la qualité de leur handling optimisent nos opérations."
+                              quote="Faithful Lift est notre partenaire privilégié sur FIH. Leur réactivité et la qualité de leur handling optimisent nos opérations."
               author="Jean-Pierre Mukendi"
               role="Directeur des Opérations"
               company="Congo Airways"

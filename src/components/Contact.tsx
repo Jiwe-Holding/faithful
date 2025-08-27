@@ -75,12 +75,12 @@ export default function Contact() {
         const marker = new google.maps.Marker({
           position: FIH,
           map,
-          title: "Faithful Lift (FLT/RDC) — Aéroport Ndjili / FIH",
+          title: "Faithful Lift — Aéroport Ndjili / FIH",
         });
 
         const info = new google.maps.InfoWindow({
           content:
-            '<div style="font-family:sans-serif"><b>FLT/RDC</b><br/>1er Étage, Bâtiment Rond<br/>Aéroport International de Ndjili — Kinshasa</div>',
+            '<div style="font-family:sans-serif"><b>Faithful Lift</b><br/>1er Étage, Bâtiment Rond<br/>Aéroport International de Ndjili — Kinshasa</div>',
         });
         marker.addListener("click", () => info.open({ anchor: marker, map }));
         setMapReady(true);
@@ -149,7 +149,7 @@ export default function Contact() {
 
         <div className="relative z-10 text-center py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Contactez FLT/RDC</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Contactez Faithful Lift</h1>
             <p className="text-xl text-gray-200 max-w-4xl mx-auto mb-8">
               <strong>Société d'assistance en escale bien établie et en plein essor</strong> — notre équipe d'experts est disponible 24h/24 sur la plateforme de <strong>Kinshasa / FIH</strong>.
             </p>
@@ -210,7 +210,7 @@ export default function Contact() {
                     <label htmlFor="service" className="block text-sm font-medium text-gray-700 mb-2">Service souhaité</label>
                     <select id="service" name="service" value={formData.service} onChange={handleChange} className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
                       <option value="">Sélectionner un service spécialisé</option>
-                      <optgroup label="Services Principaux FLT/RDC">
+                      <optgroup label="Services Principaux Faithful Lift">
                         <option value="cargo-management">Cargo Management</option>
                         <option value="lo-permits">L&O Permits</option>
                         <option value="handling-assistance">Handling Assistance</option>
